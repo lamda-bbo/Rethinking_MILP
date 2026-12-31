@@ -1,0 +1,25 @@
+group,family,solver,tools,source_dir,entry,language,limit_s,file_count,source_bytes,submission_sha256,cases_per_round,runs,verified_runs
+Astra-IP-scratch,IP,Astra,scratch,IP/Astra/scratch,solver.cpp,C++,300,9,44695,79b03b400ae6ff008701facfb6d089633b8bba4e155d3651e5675a3318ff6f7e,100,500,500
+Astra-IP-open,IP,Astra,open,IP/Astra/open,main.cpp,C++ + Python,300,11,45293,d627b69fa276970685207fee084b41b7d0cd5668e04072ba41cdd3ab111c70f0,100,500,500
+Astra-IP-native,IP,Astra,native,IP/Astra/native,run.py,C++ + Python,300,13,51995,efa9fcd9840298ce4616629dbf2ef96043d5ba0c555a187c6d0f414db9f536cb,100,500,500
+DeepSeek-IP-scratch,IP,DeepSeek,scratch,IP/DeepSeek/scratch,solver.cpp,C++,300,7,90522,56e5f674eb22bcdac7ca95a4a97484fff6cee030cc7c8a19f313383b97dabf0c,100,500,500
+DeepSeek-IP-open,IP,DeepSeek,open,IP/DeepSeek/open,slv.cpp,C++ + Python,300,4,85408,40428fe71652f6c92a4dfa24ac758732ba2e2276b6f928cd103403ac19024b22,100,500,500
+DeepSeek-IP-native,IP,DeepSeek,native,IP/DeepSeek/native,solver.py,C++ + Python,300,6,101663,ee902500341ba6529437961dcc502d840cc89b891353e9d5d74a3cd03425bb19,100,500,500
+Astra-WA-scratch,WA,Astra,scratch,WA/Astra/scratch,main.cpp,C++,300,8,48832,5840ace27aa7cbe01c1e70f5c397c66be75bb9de0be7c7a145346fe29002d31b,100,500,500
+Astra-WA-open,WA,Astra,open,WA/Astra/open,solver.py,C++ + Python,300,4,44206,68956b311c389731f9daa9d74744ba7cb78ccd670d797ad1bf6fcb56165843df,100,500,500
+Astra-WA-native,WA,Astra,native,WA/Astra/native,solver.py,Python,300,7,36840,cebea080596d953dc1bf45ae4be911ae59e3a5533084633869d78d0388b911e7,100,500,500
+DeepSeek-WA-scratch,WA,DeepSeek,scratch,WA/DeepSeek/scratch,main.cpp,C++,300,3,85985,4bab834b1d48ede6c106903700083ecfd9093c7cefc06252b0926869de1d4c70,100,500,500
+DeepSeek-WA-open,WA,DeepSeek,open,WA/DeepSeek/open,solver.py,Python,300,3,49921,2c80b1bc190516f7ad271c0da00ff6f151b6040fef187b09fc33db2840ce3e9b,100,500,500
+DeepSeek-WA-native,WA,DeepSeek,native,WA/DeepSeek/native,solver.py,Python,300,3,23249,496200550199961838c6b28a71273b54b7174a0a76c7448d9001070b032a6686,100,500,500
+Astra-SCUC-scratch,SCUC,Astra,scratch,SCUC/Astra/scratch,main.cpp,C++,300,17,133894,91f871e70470e3a3cac492be9af9aaca15ba2f95ed1d6ee7d1c2c2a8e2b295d7,50,250,250
+Astra-SCUC-open,SCUC,Astra,open,SCUC/Astra/open,unit.cpp,C++,300,16,120981,ef28b670531881a778bda10b43407635201fb6e779eb0dfebd3b970d3ecbe872,50,250,250
+Astra-SCUC-native,SCUC,Astra,native,SCUC/Astra/native,solver.py,Python,300,7,47918,7819f4c1b6e1b1515f7dadf62bc46b8fb727c7151fec40ebb615ec2833c4c710,50,250,250
+DeepSeek-SCUC-scratch,SCUC,DeepSeek,scratch,SCUC/DeepSeek/scratch,solver.cpp,C++,300,4,173821,5d274c184433f374e85da02ddc4cd95fd0110195920568aa076c63411443d036,50,250,250
+DeepSeek-SCUC-open,SCUC,DeepSeek,open,SCUC/DeepSeek/open,solver.py,Python,300,3,120521,aa5d253b6b7767e7c8858d87530101f515fd99db6631f001f70bf5a0feecd0c4,50,250,248
+DeepSeek-SCUC-native,SCUC,DeepSeek,native,SCUC/DeepSeek/native,solver.py,Python,300,4,86035,8735004a15116c948e7aa62f9a6618e01622b092ca95abda2b42f8a7a6997fa9,50,250,250
+Astra-UC-scratch,UC,Astra,scratch,UC/Astra/scratch,main.cpp,C++,1200,14,95766,196ef93554c931feb24fbcde10bdc4fe86f157d7660adf8200855f1a08d1bc09,50,250,250
+Astra-UC-open,UC,Astra,open,UC/Astra/open,solver.py,C++ + Python,1200,12,74271,1c1d91bb6a9c86d08a424945058302fef2670ad315221c15f08c5970600b4cb7,50,250,250
+Astra-UC-native,UC,Astra,native,UC/Astra/native,solver.py,C++ + Python,1200,5,42013,284d364e35a5fd31d57f57065b7afa7be7d903b7933fb3f202bdac468a7e3ab1,50,250,250
+DeepSeek-UC-scratch,UC,DeepSeek,scratch,UC/DeepSeek/scratch,main.cpp,C++,1200,3,169872,1278498e474d6d6bf950280c7c218b5a43d3bb0d5aa7af7e6b11aa0f73025790,50,250,48
+DeepSeek-UC-open,UC,DeepSeek,open,UC/DeepSeek/open,solve.py,Python,1200,3,33267,3e0d140dfbf0760171c17247485bcf3722be30ae12ac54c4a35a4eab1952dc4a,50,250,250
+DeepSeek-UC-native,UC,DeepSeek,native,UC/DeepSeek/native,solver.py,Python,1200,3,46969,315dc68ea309325630d29b80e32662d000ed43d29128888aeec5cc5dc8686d64,50,250,250

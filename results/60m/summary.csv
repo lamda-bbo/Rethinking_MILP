@@ -1,0 +1,5 @@
+group,family,solver,tools,cutoff_s,instances,round_1_verified,runs,verified_runs,verified_pct
+Gurobi14-Focus1-SCUC,SCUC,Gurobi14-Focus1,direct,3600,50,50,250,250,100.0
+Gurobi14-Focus1-UC,UC,Gurobi14-Focus1,direct,3600,50,39,250,186,74.4
+Gurobi14-SCUC,SCUC,Gurobi14,direct,3600,50,50,250,249,99.6
+Gurobi14-UC,UC,Gurobi14,direct,3600,50,43,250,215,86.0

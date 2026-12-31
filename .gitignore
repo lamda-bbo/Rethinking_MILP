@@ -1,0 +1,16 @@
+*.tar.zst
+*.tar.zst.part-*
+*.zip
+*.mps
+!examples/ip.mps
+*.mps.gz
+*.sol
+*.lic
+.DS_Store
+__pycache__/
+/build/
+/agent_runs/
+/solver_runs/
+/solver_runs_60m/
+/Rethinking-MILP-Instances-*/
+/Rethinking_MILP-Figure5/

@@ -1,0 +1,118 @@
+{
+  "counts": {
+    "final_pass": 13096,
+    "final_fail": 202
+  },
+  "records": {
+    "agent_final": 8998,
+    "solver_final": 3400,
+    "solver_candidate": 121925,
+    "hour_final": 900,
+    "hour_candidate": 28202
+  },
+  "journal_files": 5750,
+  "invalid": [
+    {
+      "kind": "agent_final",
+      "group": "DeepSeek-UC-scratch",
+      "late": "False",
+      "count": 202
+    },
+    {
+      "kind": "hour_candidate",
+      "group": "Gurobi14-Focus1-SCUC",
+      "late": "False",
+      "count": 6
+    },
+    {
+      "kind": "hour_candidate",
+      "group": "Gurobi14-Focus1-UC",
+      "late": "False",
+      "count": 154
+    },
+    {
+      "kind": "hour_candidate",
+      "group": "Gurobi14-Focus1-UC",
+      "late": "True",
+      "count": 38
+    },
+    {
+      "kind": "hour_candidate",
+      "group": "Gurobi14-SCUC",
+      "late": "False",
+      "count": 18
+    },
+    {
+      "kind": "hour_candidate",
+      "group": "Gurobi14-SCUC",
+      "late": "True",
+      "count": 1
+    },
+    {
+      "kind": "hour_candidate",
+      "group": "Gurobi14-UC",
+      "late": "False",
+      "count": 833
+    },
+    {
+      "kind": "hour_candidate",
+      "group": "Gurobi14-UC",
+      "late": "True",
+      "count": 119
+    },
+    {
+      "kind": "solver_candidate",
+      "group": "Gurobi13-UC",
+      "late": "False",
+      "count": 22
+    },
+    {
+      "kind": "solver_candidate",
+      "group": "Gurobi13-UC",
+      "late": "True",
+      "count": 15
+    },
+    {
+      "kind": "solver_candidate",
+      "group": "Gurobi14-Focus1-IP",
+      "late": "False",
+      "count": 20
+    },
+    {
+      "kind": "solver_candidate",
+      "group": "Gurobi14-Focus1-UC",
+      "late": "False",
+      "count": 23
+    },
+    {
+      "kind": "solver_candidate",
+      "group": "Gurobi14-Focus1-UC",
+      "late": "True",
+      "count": 12
+    },
+    {
+      "kind": "solver_candidate",
+      "group": "Gurobi14-IP",
+      "late": "False",
+      "count": 5
+    },
+    {
+      "kind": "solver_candidate",
+      "group": "Gurobi14-UC",
+      "late": "False",
+      "count": 12
+    },
+    {
+      "kind": "solver_candidate",
+      "group": "Gurobi14-UC",
+      "late": "True",
+      "count": 9
+    },
+    {
+      "kind": "solver_candidate",
+      "group": "Gurobi14-WA",
+      "late": "False",
+      "count": 10
+    }
+  ]
+}
